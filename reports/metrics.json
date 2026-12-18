@@ -1,0 +1,35 @@
+{
+  "rows": {
+    "clean": 87228,
+    "train": 52336,
+    "validation": 17446,
+    "test": 17446
+  },
+  "cancellation_rate": 0.2752,
+  "best_params": {
+    "n_estimators": 300,
+    "max_depth": 8,
+    "learning_rate": 0.1
+  },
+  "validation_default_xgboost": {
+    "accuracy": 0.8395047575375444,
+    "precision": 0.7409725565719788,
+    "recall": 0.6409829237817576,
+    "f1": 0.6873604287628405,
+    "roc_auc": 0.8976407446359547
+  },
+  "validation_tuned": {
+    "accuracy": 0.8398486759142497,
+    "precision": 0.7408829174664108,
+    "recall": 0.6430653894210746,
+    "f1": 0.6885172798216277,
+    "roc_auc": 0.9006819778508928
+  },
+  "test": {
+    "accuracy": 0.8381290840307234,
+    "precision": 0.7337432017025302,
+    "recall": 0.646323682566132,
+    "f1": 0.6872646733111849,
+    "roc_auc": 0.9003032352311602
+  }
+}
